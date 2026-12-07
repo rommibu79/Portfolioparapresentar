@@ -1,21 +1,21 @@
-$(document).ready(function(){
+const menuButton = document.querySelector(".menu-toggle");
+const navigation = document.querySelector(".site-nav");
 
-    $('body').on({ 'mousemove' :function( e ){
-        console.clear()
-        let clientX = e.originalEvent.clientX
-        let clientY = e.originalEvent.clientY
-        $('#cursor').css({
-            'left': (clientX - 40) + 'px',
-            'top': (clientY - 40) + 'px'
-        })
-    }})
+if (menuButton && navigation) {
+  menuButton.addEventListener("click", () => {
+    const isOpen = navigation.classList.toggle("is-open");
+    menuButton.setAttribute("aria-expanded", String(isOpen));
+    menuButton.setAttribute("aria-label", isOpen ? "Cerrar menú" : "Abrir menú");
+  });
 
-    $('a').on({
-        'mouseover': function(){
-            $('#cursor').addClass('mini')
-        },
-        'mouseout': function(){
-            $('#cursor').removeClass('mini')
-        }
-    })
-})
+  navigation.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      navigation.classList.remove("is-open");
+      menuButton.setAttribute("aria-expanded", "false");
+      menuButton.setAttribute("aria-label", "Abrir menú");
+    });
+  });
+}
+
+const year = document.querySelector("#year");
+if (year) year.textContent = new Date().getFullYear();
