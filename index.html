@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Portfolio profesional de Romina Galeano: prevención de fraude financiero y digital, análisis de datos y tecnología.">
-  <meta name="theme-color" content="#0b1220">
+  <meta name="theme-color" content="#171717">
   <title>Romina Galeano | Fraude, análisis y tecnología</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/app.css">
   <script defer src="js/app.js"></script>
 </head>
@@ -23,14 +23,14 @@
       <a href="#experiencia">Experiencia</a>
       <a href="#proyectos">Proyectos</a>
       <a href="#formacion">Formación</a>
-      <a class="nav-contact" href="#contacto">Contacto</a>
+      <a class="nav-contact" href="#contacto">Contacto <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
 
   <main>
     <section class="hero section-wrap" id="inicio">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> PORTFOLIO PROFESIONAL</p>
+        <p class="eyebrow"><span class="status-dot"></span> PORTFOLIO PROFESIONAL <span class="hero-index">01 / 05</span></p>
         <h1>Romina<br><span>Galeano.</span></h1>
         <p class="hero-role">Prevención de fraude financiero y digital <span class="accent">·</span> Análisis <span class="accent">·</span> Tecnología</p>
         <p class="hero-description">Experiencia en monitoreo transaccional y prevención de fraude en entornos financieros y digitales. Me interesa conectar el análisis, los procesos y la tecnología para comprender riesgos y construir soluciones.</p>
@@ -38,15 +38,19 @@
           <a class="button button-primary" href="#proyectos">Ver proyectos <span aria-hidden="true">↘</span></a>
           <a class="button button-ghost" href="https://www.linkedin.com/in/romina-galeano-blasco/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
         </div>
+        <p class="hero-location"><span></span> Argentina · Abierta a oportunidades</p>
       </div>
-      <div class="hero-panel" aria-label="Áreas profesionales">
-        <div class="panel-top"><span>ÁREAS DE INTERÉS</span><span class="panel-mark">01 / 04</span></div>
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="panel-center"><span class="panel-symbol">⌘</span><strong>Risk<br>&amp; Data</strong></div>
-        <div class="orbit-label label-a">FRAUDE</div>
-        <div class="orbit-label label-b">DATOS</div>
-        <div class="orbit-label label-c">TECNOLOGÍA</div>
-        <div class="panel-bottom"><span>Aprendizaje continuo</span><span>Argentina</span></div>
+
+      <div class="hero-visual" aria-label="Retrato profesional">
+        <div class="portrait-glow"></div>
+        <div class="portrait-accent portrait-accent-one"></div>
+        <div class="portrait-accent portrait-accent-two"></div>
+        <figure class="portrait-frame">
+          <img src="assets/img/romina-galeano.jpg" alt="Retrato profesional de Romina Galeano">
+          <figcaption><span>ROMINA GALEANO</span><span>FRAUDE / DATA / TECH</span></figcaption>
+        </figure>
+        <div class="portrait-sticker" aria-hidden="true">RG<span>✳</span></div>
+        <p class="visual-note">ANÁLISIS CON<br>PROPÓSITO.</p>
       </div>
       <a class="scroll-cue" href="#perfil">DESLIZÁ PARA EXPLORAR <span>↓</span></a>
     </section>
@@ -78,7 +82,10 @@
         <div class="timeline">
           <article class="timeline-item">
             <div class="timeline-date">EXPERIENCIA RECIENTE</div>
-            <div><h3>Palta <span>· Billetera digital</span></h3><p>Monitoreo transaccional y prevención de fraude. Análisis de operaciones, revisión de alertas y seguimiento de comportamientos de riesgo.</p></div>
+            <div>
+              <h3>Billetera digital <span>· Monitoreo y prevención de fraude</span></h3>
+              <p>Análisis de operaciones, revisión de alertas y seguimiento de comportamientos de riesgo. Diseño funcional de reglas de detección, criterios de riesgo, motor de scoring y mecanismos de trazabilidad de casos, con colaboración del área de Sistemas en estructuras de datos y consultas de mayor complejidad.</p>
+            </div>
           </article>
           <article class="timeline-item">
             <div class="timeline-date">EXPERIENCIA FINANCIERA</div>
@@ -99,61 +106,101 @@
       </div>
       <div class="project-grid">
         <article class="project-card project-featured">
-          <div class="project-meta"><span>01 / FRAUDE Y RIESGO</span><span class="project-state state-progress">EN DESARROLLO</span></div>
+          <div class="project-meta"><span>01 / FRAUDE Y RIESGO</span><span class="project-state state-progress">PROYECTO APLICADO</span></div>
           <div class="project-icon">⌁</div>
-          <h3>Análisis y prevención de fraude</h3>
-          <p>Proyecto académico con datos sintéticos: diseño metodológico de alertas, análisis de señales de riesgo, legajo de casos y seguimiento de acciones.</p>
-          <div class="project-tags"><span>Fraude digital</span><span>SQL</span><span>Metabase</span></div>
-          <p class="project-footnote">Trabajo académico · Datos sintéticos</p>
+          <h3>Monitoreo y prevención de fraude</h3>
+          <p>Diseño funcional de reglas de detección, criterios de riesgo, motor de scoring para priorizar alertas y una estructura de gestión y trazabilidad de casos. El motor fue implementado y probado durante un período inicial.</p>
+          <div class="project-tags"><span>Fraude digital</span><span>SQL</span><span>Metabase</span><span>Scoring</span></div>
+          <p class="project-footnote">Presentación anonimizada · Sin datos de clientes ni información interna</p>
         </article>
         <article class="project-card">
-          <div class="project-meta"><span>02 / CIBERSEGURIDAD</span><span class="project-state">PRÓXIMAMENTE</span></div>
+          <div class="project-meta"><span>02 / PROYECTO ACADÉMICO</span><span class="project-state state-progress">EN DESARROLLO</span></div>
+          <div class="project-icon">◎</div>
+          <h3>Fraude financiero y digital</h3>
+          <p>Proyecto académico con datos sintéticos: metodología de alertas, análisis de señales de riesgo, legajo de casos y seguimiento de acciones.</p>
+          <div class="project-tags"><span>Datos sintéticos</span><span>Riesgo</span><span>Investigación</span></div>
+          <p class="project-footnote">Trabajo de diplomatura</p>
+        </article>
+        <article class="project-card">
+          <div class="project-meta"><span>03 / CIBERSEGURIDAD</span><span class="project-state">PRÓXIMAMENTE</span></div>
           <div class="project-icon">⌘</div>
           <h3>Ciberseguridad</h3>
           <p>Espacio reservado para incorporar el trabajo, sus objetivos y las herramientas utilizadas.</p>
           <span class="project-placeholder">Contenido pendiente de recuperar</span>
         </article>
         <article class="project-card">
-          <div class="project-meta"><span>03 / PROGRAMACIÓN</span><span class="project-state">PRÓXIMAMENTE</span></div>
+          <div class="project-meta"><span>04 / PROGRAMACIÓN</span><span class="project-state">PRÓXIMAMENTE</span></div>
           <div class="project-icon">{ }</div>
           <h3>Python</h3>
           <p>Ejercicios y desarrollos relacionados con programación, automatización y análisis de datos.</p>
           <span class="project-placeholder">Contenido pendiente de recuperar</span>
         </article>
         <article class="project-card">
-          <div class="project-meta"><span>04 / VISUALIZACIÓN</span><span class="project-state">PRÓXIMAMENTE</span></div>
+          <div class="project-meta"><span>05 / VISUALIZACIÓN</span><span class="project-state">PRÓXIMAMENTE</span></div>
           <div class="project-icon">▥</div>
           <h3>Power BI</h3>
           <p>Espacio para dashboards, reportes e iniciativas de visualización de información.</p>
           <span class="project-placeholder">Contenido pendiente de recuperar</span>
         </article>
         <article class="project-card">
-          <div class="project-meta"><span>05 / DISEÑO</span><span class="project-state">PRÓXIMAMENTE</span></div>
+          <div class="project-meta"><span>06 / DISEÑO Y DESARROLLO</span><span class="project-state">PRÓXIMAMENTE</span></div>
           <div class="project-icon">◈</div>
-          <h3>Figma · UX/UI</h3>
-          <p>Prototipos, diseño de interfaces y experiencias de usuario.</p>
-          <span class="project-placeholder">Contenido pendiente de recuperar</span>
-        </article>
-        <article class="project-card">
-          <div class="project-meta"><span>06 / DESARROLLO WEB</span><span class="project-state">PRÓXIMAMENTE</span></div>
-          <div class="project-icon">&lt;/&gt;</div>
-          <h3>JavaScript</h3>
-          <p>Espacio reservado para ejercicios y proyectos de desarrollo web.</p>
+          <h3>Figma · UX/UI · JavaScript</h3>
+          <p>Prototipos, diseño de interfaces, experiencias de usuario y ejercicios de desarrollo web.</p>
           <span class="project-placeholder">Contenido pendiente de recuperar</span>
         </article>
       </div>
     </section>
 
     <section class="education-section" id="formacion">
-      <div class="section-wrap content-section education-grid">
+      <div class="section-wrap content-section">
         <div class="section-heading">
           <p class="eyebrow">04 — FORMACIÓN</p>
           <h2>Aprendizaje<br><span>en movimiento.</span></h2>
         </div>
-        <div class="education-card">
-          <span class="education-label">EN CURSO</span>
-          <h3>Diplomatura en Fraude Financiero y Digital</h3>
-          <p>Formación orientada al análisis de riesgos, prevención, investigación y comprensión de modalidades de fraude en entornos financieros y digitales.</p>
+        <div class="education-grid">
+          <article class="education-card education-featured">
+            <span class="education-label">EN CURSO · FINALIZACIÓN PREVISTA 12/12/2026</span>
+            <h3>Diplomatura en Prevención de Fraude Financiero y Digital</h3>
+            <p>IA Academia · 2026</p>
+            <p class="education-detail">Tipologías de fraude, matrices de riesgo, controles preventivos, monitoreo transaccional, scoring, análisis de datos, compliance e investigación de incidentes.</p>
+          </article>
+          <article class="education-card">
+            <span class="education-label">FORMACIÓN UNIVERSITARIA</span>
+            <h3>Licenciatura en Comunicación Social</h3>
+            <p>Universidad Nacional de Córdoba · 2011</p>
+            <p class="education-detail">Comunicación institucional, investigación, planificación, redacción profesional y análisis de información.</p>
+          </article>
+          <article class="education-card">
+            <span class="education-label">FORMACIÓN COMPLEMENTARIA</span>
+            <h3>Organización de Eventos y Eventos Institucionales</h3>
+            <p>Universidad Nacional de Córdoba · 2016</p>
+            <p class="education-detail">Planificación, logística, coordinación de equipos y gestión de recursos.</p>
+          </article>
+          <article class="education-card">
+            <span class="education-label">FORMACIÓN COMPLEMENTARIA</span>
+            <h3>Creación de Micro y Pequeñas Empresas</h3>
+            <p>UNC · Facultad de Ciencias Económicas · 2018</p>
+            <p class="education-detail">Planificación comercial, gestión administrativa y evaluación de oportunidades de negocio.</p>
+          </article>
+          <article class="education-card">
+            <span class="education-label">MARKETING Y COMUNICACIÓN DIGITAL</span>
+            <h3>Diplomatura en Marketing Digital y Social Media</h3>
+            <p>Universidad Tecnológica Nacional · 2019</p>
+            <p class="education-detail">Estrategias digitales, posicionamiento, contenidos, redes sociales y análisis de resultados.</p>
+          </article>
+          <article class="education-card">
+            <span class="education-label">ANÁLISIS DE DATOS</span>
+            <h3>Data &amp; Analytic Starter</h3>
+            <p>Grupo Financiero Galicia · 2021</p>
+            <p class="education-detail">Introducción al análisis de datos, interpretación de indicadores y detección de patrones.</p>
+          </article>
+          <article class="education-card">
+            <span class="education-label">ANÁLISIS DE DATOS</span>
+            <h3>Data &amp; Analytic Grown</h3>
+            <p>Grupo Financiero Galicia · 2022</p>
+            <p class="education-detail">Análisis de información de negocio, tendencias, resultados y oportunidades de mejora.</p>
+          </article>
         </div>
       </div>
     </section>
@@ -174,7 +221,7 @@
   <footer class="site-footer">
     <a class="brand" href="#inicio">RG<span>.</span></a>
     <p>Romina Galeano · Portfolio profesional</p>
-    <a href="https://github.com/rommibu" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    <a href="https://github.com/rommibu79" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
     <span>© <span id="year">2026</span></span>
   </footer>
 </body>
