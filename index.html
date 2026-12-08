@@ -8,7 +8,7 @@
   <title>Romina Galeano | Fraude, análisis y tecnología</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/app.css">
   <script defer src="js/app.js"></script>
 </head>
@@ -36,7 +36,7 @@
         <p class="hero-description">Experiencia en monitoreo transaccional y prevención de fraude en entornos financieros y digitales. Me interesa conectar el análisis, los procesos y la tecnología para comprender riesgos y construir soluciones.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#proyectos">Ver proyectos <span aria-hidden="true">↘</span></a>
-          <a class="button button-ghost" href="https://www.linkedin.com/in/romina-galeano-blasco/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a class="button button-ghost" href="https://www.linkedin.com/in/rominagaleanoblasco/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
         </div>
         <p class="hero-location"><span></span> Argentina · Abierta a oportunidades</p>
       </div>
@@ -102,55 +102,70 @@
     <section class="section-wrap content-section projects-section" id="proyectos">
       <div class="section-heading projects-heading">
         <div><p class="eyebrow">03 — PROYECTOS</p><h2>Aprender haciendo.<br><span>Explorar y resolver.</span></h2></div>
-        <p class="heading-note">Una selección de trabajos y áreas de desarrollo. Los proyectos que todavía no están disponibles se incorporarán a medida que recupere y organice sus materiales.</p>
+        <p class="heading-note">Proyectos aplicados y académicos vinculados con prevención de fraude, análisis de datos y tecnología. Seleccioná cada tarjeta para conocer su alcance, metodología y estado.</p>
       </div>
       <div class="project-grid">
         <article class="project-card project-featured">
           <div class="project-meta"><span>01 / FRAUDE Y RIESGO</span><span class="project-state state-progress">PROYECTO APLICADO</span></div>
-          <div class="project-icon">⌁</div>
+          <img class="project-art" src="assets/img/project-fraud.svg" alt="Ilustración de monitoreo de transacciones y detección de alertas">
           <h3>Monitoreo y prevención de fraude</h3>
-          <p>Diseño funcional de reglas de detección, criterios de riesgo, motor de scoring para priorizar alertas y una estructura de gestión y trazabilidad de casos. El motor fue implementado y probado durante un período inicial.</p>
+          <p>Diseño funcional de reglas de detección, criterios de riesgo, motor de scoring para priorizar alertas y estructura de gestión y trazabilidad de casos.</p>
           <div class="project-tags"><span>Fraude digital</span><span>SQL</span><span>Metabase</span><span>Scoring</span></div>
-          <p class="project-footnote">Presentación anonimizada · Sin datos de clientes ni información interna</p>
+          <button class="project-open" type="button" data-project="fraude-aplicado">Explorar proyecto <span aria-hidden="true">↗</span></button>
         </article>
         <article class="project-card">
           <div class="project-meta"><span>02 / PROYECTO ACADÉMICO</span><span class="project-state state-progress">EN DESARROLLO</span></div>
-          <div class="project-icon">◎</div>
+          <img class="project-art" src="assets/img/project-academic.svg" alt="Ilustración de análisis de riesgo y legajo digital">
           <h3>Fraude financiero y digital</h3>
           <p>Proyecto académico con datos sintéticos: metodología de alertas, análisis de señales de riesgo, legajo de casos y seguimiento de acciones.</p>
           <div class="project-tags"><span>Datos sintéticos</span><span>Riesgo</span><span>Investigación</span></div>
-          <p class="project-footnote">Trabajo de diplomatura</p>
+          <button class="project-open" type="button" data-project="fraude-academico">Explorar proyecto <span aria-hidden="true">↗</span></button>
         </article>
         <article class="project-card">
-          <div class="project-meta"><span>03 / CIBERSEGURIDAD</span><span class="project-state">PRÓXIMAMENTE</span></div>
-          <div class="project-icon">⌘</div>
+          <div class="project-meta"><span>03 / CIBERSEGURIDAD</span><span class="project-state">ÁREA DE ESTUDIO</span></div>
+          <img class="project-art" src="assets/img/project-cyber.svg" alt="Ilustración de ciberseguridad y protección digital">
           <h3>Ciberseguridad</h3>
-          <p>Espacio reservado para incorporar el trabajo, sus objetivos y las herramientas utilizadas.</p>
-          <span class="project-placeholder">Contenido pendiente de recuperar</span>
+          <p>Interés y formación en seguridad de entornos digitales, identificación de amenazas y controles de protección.</p>
+          <div class="project-tags"><span>Seguridad digital</span><span>Riesgos</span><span>Controles</span></div>
+          <button class="project-open" type="button" data-project="ciberseguridad">Ver alcance <span aria-hidden="true">↗</span></button>
         </article>
         <article class="project-card">
-          <div class="project-meta"><span>04 / PROGRAMACIÓN</span><span class="project-state">PRÓXIMAMENTE</span></div>
-          <div class="project-icon">{ }</div>
+          <div class="project-meta"><span>04 / PROGRAMACIÓN</span><span class="project-state">EN APRENDIZAJE</span></div>
+          <img class="project-art" src="assets/img/project-python.svg" alt="Ilustración de código y programación Python">
           <h3>Python</h3>
-          <p>Ejercicios y desarrollos relacionados con programación, automatización y análisis de datos.</p>
-          <span class="project-placeholder">Contenido pendiente de recuperar</span>
+          <p>Aprendizaje aplicado a programación, automatización y análisis de datos, con ejercicios orientados a problemas concretos.</p>
+          <div class="project-tags"><span>Python</span><span>Pandas</span><span>Automatización</span></div>
+          <button class="project-open" type="button" data-project="python">Ver alcance <span aria-hidden="true">↗</span></button>
         </article>
         <article class="project-card">
-          <div class="project-meta"><span>05 / VISUALIZACIÓN</span><span class="project-state">PRÓXIMAMENTE</span></div>
-          <div class="project-icon">▥</div>
-          <h3>Power BI</h3>
-          <p>Espacio para dashboards, reportes e iniciativas de visualización de información.</p>
-          <span class="project-placeholder">Contenido pendiente de recuperar</span>
+          <div class="project-meta"><span>05 / VISUALIZACIÓN</span><span class="project-state">ÁREA DE DESARROLLO</span></div>
+          <img class="project-art" src="assets/img/project-powerbi.svg" alt="Ilustración de tablero de indicadores y gráficos">
+          <h3>Power BI y visualización</h3>
+          <p>Área de desarrollo enfocada en transformar información en indicadores, reportes y visualizaciones útiles para la toma de decisiones.</p>
+          <div class="project-tags"><span>Dashboards</span><span>Indicadores</span><span>Datos</span></div>
+          <button class="project-open" type="button" data-project="powerbi">Ver alcance <span aria-hidden="true">↗</span></button>
         </article>
         <article class="project-card">
-          <div class="project-meta"><span>06 / DISEÑO Y DESARROLLO</span><span class="project-state">PRÓXIMAMENTE</span></div>
-          <div class="project-icon">◈</div>
+          <div class="project-meta"><span>06 / DISEÑO Y DESARROLLO</span><span class="project-state">ÁREA DE EXPLORACIÓN</span></div>
+          <img class="project-art" src="assets/img/project-ux.svg" alt="Ilustración de diseño de interfaces y experiencia de usuario">
           <h3>Figma · UX/UI · JavaScript</h3>
-          <p>Prototipos, diseño de interfaces, experiencias de usuario y ejercicios de desarrollo web.</p>
-          <span class="project-placeholder">Contenido pendiente de recuperar</span>
+          <p>Exploración de diseño de interfaces, prototipado y desarrollo web, con foco en claridad y experiencia de usuario.</p>
+          <div class="project-tags"><span>Figma</span><span>UX/UI</span><span>JavaScript</span></div>
+          <button class="project-open" type="button" data-project="ux">Ver alcance <span aria-hidden="true">↗</span></button>
         </article>
       </div>
     </section>
+
+    <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-top">
+        <p class="eyebrow" id="dialog-kicker">DETALLE DEL PROYECTO</p>
+        <button class="dialog-close" type="button" aria-label="Cerrar detalle">×</button>
+      </div>
+      <h2 id="dialog-title"></h2>
+      <p class="dialog-summary" id="dialog-summary"></p>
+      <div class="dialog-content" id="dialog-content"></div>
+      <div class="dialog-footer"><span>ROMINA GALEANO · PORTFOLIO PROFESIONAL</span><button class="button button-ghost dialog-close" type="button">Cerrar</button></div>
+    </dialog>
 
     <section class="education-section" id="formacion">
       <div class="section-wrap content-section">
@@ -212,7 +227,7 @@
       <div class="contact-actions">
         <a class="button button-primary" href="mailto:Tecnofull.lavalleja.cba@gmail.com">Enviar un correo ↗</a>
         <a class="button button-ghost" href="https://wa.me/5493516079540" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
-        <a class="button button-ghost" href="https://www.linkedin.com/in/romina-galeano-blasco/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a class="button button-ghost" href="https://www.linkedin.com/in/rominagaleanoblasco/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
       </div>
       <p class="contact-email">Tecnofull.lavalleja.cba@gmail.com</p>
     </section>
